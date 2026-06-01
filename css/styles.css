@@ -1,0 +1,154 @@
+body {
+  background-color: #f9f8f7;
+  font-family: "Inter", sans-serif;
+}
+.sign-up {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.card-container {
+  width: 552px;
+  height: 832px;
+  background-color: #fff;
+  padding: 30px 64px 10px 64px;
+  border-radius: 30px;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.1);
+  -webkit-box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.1);
+  -moz-box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.1);
+}
+.card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.premium {
+  font-size: 25px;
+  line-height: 48px;
+}
+.pricing {
+  font-size: 23px;
+}
+.month {
+  font-size: 16px;
+}
+.premium,
+.pricing,
+.month {
+  color: #212628;
+  font-weight: 700;
+  letter-spacing: 0px;
+}
+.pricing,
+.month {
+  line-height: 25px;
+}
+.title-desc {
+  color: #212628;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 23px;
+}
+.sign-up-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 27px;
+  margin-top: 43px;
+}
+input,
+.country-select {
+  height: 54px;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  padding-left: 24px;
+  padding-right: 54px;
+  display: block;
+  outline: none;
+  width: 100%;
+  color: #212628;
+  opacity: 50%;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+.card-input {
+  width: 100%;
+  position: relative;
+}
+.card-icon {
+  position: absolute;
+  top: 18px;
+  right: 25px;
+}
+.date-input,
+.place-input {
+  display: flex;
+  column-gap: 22px;
+}
+.date,
+.country-select {
+  width: 282px;
+  padding-right: 110px;
+}
+.cvv,
+.zip {
+  width: 120px;
+  padding-right: 0px;
+}
+.policy {
+  width: 100%;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 1px solid #000;
+  opacity: 70%;
+  background-color: #fff;
+}
+.get-started {
+  width: 370px;
+  height: 64px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  border-radius: 32px;
+  background-image: linear-gradient(
+    to right,
+    #c23584,
+    #e2306c,
+    #f77736,
+    #fa963e
+  );
+  border: none;
+}
+.coupon {
+  color: #e1306c;
+  width: 370px;
+  height: 64px;
+  font-size: 18px;
+  line-height: 32px;
+  font-weight: 700;
+  margin: auto;
+  text-align: center;
+}
+.get-started-span {
+  text-decoration: line-through;
+  opacity: 50%;
+}
+.terms,
+.privacy {
+  color: #e2306c;
+  text-decoration: underline;
+}
+input:focus {
+  border: 2px solid #e2306c;
+}
